@@ -1,61 +1,71 @@
-<h1 align="left" id="macropower-title">:wave: Hello there! I'm Nicolas Castex</h1>
-<h3 align="left">I am a Freelance Web developer.</h3>
 
-<br>
+<h1 align="left">Hi, I'm Nicolas Castex 👋</h1>
 
-<h2 align="left" id="macropower-tech">Favorite Tech</h2>
+<h3>Freelance Full-Stack & Agentic Developer</h3>
 
-> Tools, languages, and other things that I like to work with.
-<table>
-  <tr>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://consultant-webdesigner.fr/wp-content/uploads/2016/12/Logo-Symfony2-e1478873913213.png" width="48" height="48" alt="Symfony" />
-      </a>
-      <br>Symfony
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://cdn-icons-png.flaticon.com/512/136/136530.png" width="48" height="48" alt="JavaScript" />
-      </a>
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech" >
-        <img src="https://images.assetsdelivery.com/compings_v2/mo75/mo752103/mo75210300005.jpg" width="48" height="48" alt="React" />
-      </a>
-      <br>React
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://camo.githubusercontent.com/bec2c92468d081617cb3145a8f3d8103e268bca400f6169c3a68dc66e05c971e/68747470733a2f2f76352e676574626f6f7473747261702e636f6d2f646f63732f352e302f6173736574732f6272616e642f626f6f7473747261702d6c6f676f2d736861646f772e706e67" width="48" height="48" alt="Bootstrap" />
-      </a>
-      <br>Bootstrap
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/480px-Tailwind_CSS_Logo.svg.png" width="48" height="48" alt="Tailwind Css" />
-      </a>
-      <br>Tailwind CSS
-    </td>
-    <td align="center"  width="96">
-      <a href="#macropower-tech">
-        <img src="https://ih1.redbubble.net/image.738129642.6518/raf,750x1000,075,t,FFFFFF:97ab1c12de.jpg" width="48" height="48" alt="Linux" />
-      </a>
-      <br>Linux
-    </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_128.svg" width="48" height="48" alt="Powershell" />
-      </a>
-      <br>Powershell
-    </td>
-    <td align="center"  width="96">
-      <a href="#macropower-tech">
-        <img src="https://img2.freepng.fr/20180803/bkf/kisspng-logo-mysql-database-phpmyadmin-mysql-digital-agency-maidenhead-web-agency-uk-5b6475c3513438.3209368415333104033326.jpg" width="48" height="48" alt="MySQL" />
-      </a>
-      <br>MySQL
-    </td>
-  </tr>
-</table>
+Building modern, scalable and efficient digital products with software engineering and AI-powered development workflows.
 
+**Rapid delivery · Automation · Code quality · Cost efficiency**
+
+![Freelance](https://img.shields.io/badge/Freelance-Available-22c55e?style=flat-square)
+![Location](https://img.shields.io/badge/Location-France-2563eb?style=flat-square)
+![Remote](https://img.shields.io/badge/Remote-Friendly-8b5cf6?style=flat-square)
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+[![Frontend](https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind)](https://skillicons.dev)
+
+### Backend & Databases
+
+[![Backend](https://skillicons.dev/icons?i=php,symfony,laravel,nodejs,nestjs,mysql,postgres,prisma)](https://skillicons.dev)
+
+### Desktop & Mobile
+
+[![Desktop](https://skillicons.dev/icons?i=rust,tauri,react)](https://skillicons.dev)
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+### DevOps & Infrastructure
+
+[![DevOps](https://skillicons.dev/icons?i=docker,linux,git,githubactions,cloudflare)](https://skillicons.dev)
+
+![Dokploy](https://img.shields.io/badge/Dokploy-171717?style=flat-square)
+
+---
+
+## 🤖 AI & Agentic Engineering
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-181818?style=for-the-badge&logo=openai&logoColor=white)
+![Local LLMs](https://img.shields.io/badge/Local_LLMs-6366F1?style=for-the-badge)
+![Whisper](https://img.shields.io/badge/Whisper-2563EB?style=for-the-badge)
+
+- AI Agent Orchestration
+- Multi-Agent Workflows
+- Context & Prompt Engineering
+- Custom Agent Skills
+- Workflow Automation
+- AI-Assisted Software Engineering
+- Local AI Model Integration
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+| :--- | :--- |
+| **[Murmur](https://mur-mur.dev)** | Local, privacy-first AI voice dictation software. |
+| **[Lead Qualify](https://lead-qualify.com)** | SaaS platform for automated lead qualification. |
+
+---
+
+## 🌐 Connect with me
+
+[![Malt](https://img.shields.io/badge/Malt-FC5757?style=for-the-badge&logo=malt&logoColor=white)](https://www.malt.fr/profile/nicolascastex)
+
+**Available for freelance & remote opportunities.**
